@@ -16,10 +16,7 @@ body {
     min-height: 100vh;
     color: black;
     font-family: Kanit;
-    overflow: hidden; /* Prevent scrolling while loading */
-
 }
-
 
 #headerhome {
     padding: 200PX;
@@ -43,10 +40,9 @@ body {
 }
 @media (max-width: 768px) {
     section {
-        padding: 10px; /* Less padding on smaller screens */
+        padding: 10px;
     }
 }
-
 
 .header {
     position: fixed;
@@ -58,11 +54,11 @@ body {
     justify-content: space-between;
     align-items: center;
     z-index: 100; 
-    transition: top 0.3s; /* Smooth transition for hiding/showing */
+    transition: top 0.3s;
 
 }
 .header.hidden {
-    top: -100px; /* Move header off screen */
+    top: -100px;
 }
 .header::before {
     content: '';
@@ -71,41 +67,40 @@ body {
     left: 0;
     width: 100%;
     height: 100%;
-    background: rgba(0, 0, 0, 0.1); /* Slightly darker background for better contrast */
+    background: rgba(0, 0, 0, 0.1);
     backdrop-filter: blur(50px);
     z-index: -1;
 }
 
 .logo {
     font-size: 2rem;
-    color: #0c6; /* Keep logo color */
+    color: #0c6;
     text-decoration: none;
     font-weight: 700;
 }
 
 .navbar a {
     font-size: 1.15rem;
-    color: #333; /* Darker color for better visibility */
+    color: #333; 
     text-decoration: none;
     font-weight: bold;
     margin-left: 2.5rem;
-    transition: transform 0.3s ease, color 0.3s ease; /* Smooth transition for transform and color */
+    transition: transform 0.3s ease, color 0.3s ease; 
 
 }
 
 #check {
     display: none;
 }
-/* Add hover effect for desktop */
 .navbar a:hover {
-    transform: scale(1.1); /* Increase size on hover */
-    color: #00D4FF; /* Change text color to blue */
+    transform: scale(1.1); 
+    color: #00D4FF; 
 }
 .icons {
     position: absolute;
     right: 5%;
     font-size: 2.8rem;
-    color: #00331a; /* Darker color for better visibility */
+    color: #00331a; 
     cursor: pointer;
     display: none;
 }
@@ -115,8 +110,8 @@ body {
 }
 
 .navbar a.active {
-    color: #0c6; /* Green color for active link */
-    border-bottom: 2px solid #0c6; /* Optional: underline to highlight the active link */
+    color: #0c6;
+    border-bottom: 2px solid #0c6;
 }
 @media (max-width: 992px) {
     .header {
@@ -147,7 +142,7 @@ body {
         left: 0;
         width: 100%;
         height: 0;
-        background: rgba(0, 0, 0, 0.1); /* Slightly darker background for better contrast */
+        background: rgba(0, 0, 0, 0.1); 
         backdrop-filter: blur(50px);
         box-shadow: 0 .5rem 1rem rgba(0, 0, 0, 0.1);
         overflow: hidden;
@@ -166,7 +161,7 @@ body {
         transform: translateY(-50px);
         opacity: 0;
         transition: .3s ease;
-        color: #00331a; /* White text for better visibility */
+        color: #00331a;
     }
 
     #check:checked ~ .navbar a {
@@ -176,9 +171,6 @@ body {
     }
 }
 
-
-
-/* Flexbox for horizontal alignment */
 .home-content {
     display: flex;
     justify-content: center;
@@ -190,10 +182,11 @@ body {
 }
 
 .image-section img {
-    width: 300px; /* Adjust as needed */
+    width: 300px;
     height: 300px;
     border-radius: 50%;
-    margin-right: 30px; /* Space between image and text */
+    margin-right: 30px;
+
 }
 .chano {
     font-weight: bold;
@@ -215,7 +208,6 @@ body {
     color: #29B60B;
 }
 
-/* Aligning the button and icons in one row */
 .projects-and-icons {
     display: flex;
     align-items: center;
@@ -239,7 +231,7 @@ body {
     z-index: 1;
     overflow: hidden;
     transition: .5s;
-    margin-right: 20px; /* Space between button and icons */
+    margin-right: 20px;
 }
 
 .projects-btn::before {
@@ -282,7 +274,7 @@ body {
     z-index: 1;
     overflow: hidden;
     transition: .5s;
-    margin: 0 10px; /* Space between icons */
+    margin: 0 10px;
 }
 
 .social-icons a:hover {
@@ -306,7 +298,6 @@ body {
     width: 100%;
 }
 
-/* Responsive */
 @media (max-width: 768px) {
     .home-content {
         flex-direction: column;
@@ -325,7 +316,7 @@ body {
     .projects-btn {
         padding: 8px 15px;
         font-size: 1rem;
-        margin-bottom: 15px; /* Space between button and icons */
+        margin-bottom: 15px; 
     }
 
     .social-icons a {
@@ -334,9 +325,6 @@ body {
 }
 
 
-
-
-/* Container styling for About Me section */
 .aboutcontainer {
     max-width: 1200px;
     margin: 0 auto;
@@ -366,53 +354,47 @@ body {
 }
 
 .tab-links {
-    color: grey; /* Default color for the tabs */
+    color: grey;
     cursor: pointer;
     padding: 0.5rem 1rem;
     margin: 0 0.5rem;
     border: 1px solid transparent;
     font-weight: bold;
-    transition: transform 0.3s ease, color 0.3s ease; /* Smooth transition for size and color */
-    font-size: 1.5rem; /* Increase the font size of the tabs */
-    position: relative; /* Needed for positioning the hover effect */
+    transition: transform 0.3s ease, color 0.3s ease;
+    font-size: 1.5rem;
+    position: relative;
 
     &:hover {
-        transform: scale(1.1); /* Make the tab slightly bigger on hover */
-        color: #00D4FF; /* Change text color to green on hover */
+        transform: scale(1.1); 
+        color: #00D4FF;
     }
 
     &.active-link {
-        /* Optional: retain any specific styles for the active link */
-        color: #29B60B; /* Change active tab text color */
+        color: #29B60B;
     }
 }
 
-/* Optional: to provide a clearer visual indication of the active tab */
 .tab-links::after {
     content: '';
     position: absolute;
-    bottom: -5px; /* Adjust this value based on your design */
+    bottom: -5px; 
     left: 50%;
     transform: translateX(-50%);
     width: 100%;
-    height: 2px; /* Thickness of the underline */
-    background: green; /* Active tab underline color */
-    visibility: hidden; /* Initially hidden */
+    height: 2px;
+    background: green;
+    visibility: hidden; 
 }
 
 .tab-links.active-link::after {
-    visibility: visible; /* Show the underline for the active tab */
+    visibility: visible;
 }
 
 .tab-contents {
-    display: none;
     padding: 1rem;
     border-radius: 8px;
     background-color: #ffffff; 
     margin-bottom: 1rem;
-}
-
-.tab-contents.active-tab {
     display: block;
 }
 
@@ -427,66 +409,18 @@ body {
     font-weight: bold; 
 }
 
-/* General styles for skills */
-.skills-container {
-    display: grid; 
-    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); /* Responsive grid */
-    gap: 1rem; /* Space between items */
-}
 
-.skill-item {
-    display: flex;
-    flex-direction: column; 
-    align-items: center;
-    text-align: center;
-    margin: 0;
-    padding: 1rem;
-    background-color: #fff; /* Background for skill items */
-    border: 1px solid #ebebeb; /* Light border */
-    border-radius: 8px; /* Rounded corners */
-    transition: transform 0.3s, box-shadow 0.3s; /* Add transition for effects */
-}
-
-/* Hover effect for skill items */
-.skill-item:hover {
-    transform: translateY(-5px); /* Move the item up slightly */
-    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2); /* Add shadow effect */
-}
-
-/* Style for skill images */
-.skill-image {
-    width: 60px; /* Set a standard size */
-    height: auto; 
-}
-
-/* Style for skill texts */
-.skill-item p {
-    margin-top: 0.5rem;
-    font-weight: bold; /* Make text bold */
-    color: #00D4FF; /* Change text color */
-    font-size: 1.1rem; /* Increase font size for better visibility */
-}
-
-/* Responsive adjustments */
 @media (max-width: 768px) {
     .aboutcontainer {
-        padding: 1rem; /* Reduce padding on smaller screens */
+        padding: 1rem;
     }
 
     .tab-titles {
-        flex-direction: column; /* Stack tabs vertically on small screens */
+        flex-direction: column;
     }
 
     .tab-links {
-        margin: 0.5rem 0; /* Adjust margin for tabs */
-    }
-
-    .skill-image {
-        width: 50px; /* Adjust size for mobile */
-    }
-
-    .skill-item {
-        margin: 0.5rem; /* Adjust margin for smaller screens */
+        margin: 0.5rem 0;
     }
 }
 
@@ -496,46 +430,7 @@ h3.sub-title {
     color: #00D4FF; 
 }
 
-.experience-list,
-.education-list {
-    list-style: none; 
-    padding: 0; 
-    margin: 0;
-}
 
-.experience-item,
-.education-item {
-    margin-bottom: 1.5rem; 
-    border-bottom: 1px solid #ebebeb; 
-    padding-bottom: 1rem;
-}
-
-.experience-title,
-.education-title {
-    font-weight: bold; 
-    color: #00D4FF; 
-}
-
-.experience-date,
-.education-date {
-    font-size: 0.9rem; 
-    color: #6c757d;
-    margin-left: 10px;
-}
-
-.experience-details ul {
-    padding-left: 1.2rem; 
-}
-
-.experience-details li,
-.education-item p {
-    margin: 0.5rem 0;
-    color: #6c757d;
-}
-
-/* Responsive adjustments */
-
-/* For tablet and below */
 @media (max-width: 1024px) {
     .aboutcontainer {
         padding: 1.5rem;
@@ -544,46 +439,10 @@ h3.sub-title {
     .tab-titles {
         justify-content: space-around;
     }
-
-    .skills-container {
-        justify-content: center;
-    }
-
-    .skill-item {
-        margin: 0.5rem;
-    }
     
     .tab-links {
         font-size: 0.9rem;
         padding: 0.5rem;
-    }
-}
-
-/* For mobile screens */
-@media (max-width: 768px) {
-    .aboutcontainer {
-        padding: 1rem;
-    }
-    
-    .tab-titles {
-        flex-direction: column;
-        align-items: center;
-    }
-
-    .tab-links {
-        margin: 0.25rem 0;
-        padding: 0.5rem 1rem;
-        width: 100%;
-        text-align: center;
-    }
-
-    .skills-container {
-        flex-direction: column;
-        align-items: center;
-    }
-
-    .skill-item {
-        margin: 0.5rem 0;
     }
 }
 
@@ -595,55 +454,7 @@ h3.sub-title {
     .highlight-name {
         font-size: 1.1rem;
     }
-
-    .skill-image {
-        width: 40px;
-    }
-
-    .experience-title,
-    .education-title {
-        font-size: 1rem;
-    }
 }
-
-
-
-/* Media Queries for Responsiveness */
-@media (max-width: 768px) {
-    .aboutcontainer {
-        padding: 1rem; /* Reduce padding on smaller screens */
-    }
-
-    .tab-titles {
-        flex-direction: column; /* Stack tabs vertically on small screens */
-    }
-
-    .tab-links {
-        margin: 0.2rem 0; /* Adjust margin for stacked tabs */
-        padding: 0.5rem; /* Adjust padding for easier tapping */
-    }
-
-    .skills-container {
-        justify-content: center; /* Center skills on smaller screens */
-    }
-}
-
-@media (max-width: 480px) {
-    .about-text {
-        font-size: 0.9rem; /* Reduce font size on very small screens */
-    }
-
-    .skill-image {
-        width: 40px; /* Further reduce icon size */
-    }
-
-    .sub-title {
-        font-size: 1.2rem; /* Adjust sub-title size */
-    }
-}
-
-
-
 
 
 .sub-title {
@@ -678,27 +489,25 @@ h3.sub-title {
 }
 
 .services-list div p {
-    color: #6c757d; /* Light grey color */
-    font-size: 14px; /* Adjusted font size */
-    line-height: 1.6; /* Line spacing for readability */
+    color: #6c757d; 
+    font-size: 14px;
+    line-height: 1.6;
 }
 
 .services-list div:hover {
     background: linear-gradient(rgba(0, 0, 0, .6), rgba(0, 212, 255, 1), #29B60B);
     transform: translateY(-10px);
-    color: #fff; /* Change all text color to white */
+    color: #fff; 
 }
 
 .services-list div:hover h2, 
 .services-list div:hover p, 
 .services-list div:hover i {
-    color: #fff; /* Change text to white on hover */
-    font-weight: bold; /* Make the text bold */
+    color: #fff; 
+    font-weight: bold; 
 }
 
 
-/* PROJECTS */
-/* Label styling for Featured Projects and Sub-Label */
 .projects-labels {
     text-align: center;
     margin-bottom: 30px;
@@ -712,440 +521,234 @@ h3.sub-title {
 }
 
 .sub-label {
-    font-size: 1.2rem; /* Larger for emphasis */
+    font-size: 1.2rem;
     font-style: italic;
-    color: #29B60B; /* Green color */
+    color: #29B60B;
     margin-bottom: 20px;
 }
 
-/* Project Section Styles */
 .projects-section {
     display: flex;
     flex-direction: column;
-    align-items: center; /* Center all content horizontally */
-    gap: 20px;
-    padding: 20px;
-}
-
-/* Project Container */
-.project-container {
-    display: flex;
-    align-items: center; /* Center items vertically */
-    justify-content: center; /* Center items horizontally */
-    gap: 10px; /* Space between the project card and arrow */
-}
-
-/* Right Arrow Link */
-/* Right Arrow Link */
-.arrow-link {
-    display: flex; /* Use flex to center the icon */
-    margin: 30px 0; /* Add margin to each arrow link for spacing */
-
-    align-items: center; /* Center vertically */
-    text-decoration: none; /* Remove underline */
-    color: #29B60B; /* Color of the arrow icon */
-    transition: transform 0.3s ease, color 0.3s ease; /* Smooth transition for effects */
-    font-size: 38px; /* Increase size of the icon */
-}
-.arrow-container {
-    display: flex;
-    flex-direction: column; /* Stack the arrows vertically */
-    align-items: center; /* Center align the arrows */
-    margin-top: 10px; /* Add margin to the top for spacing */
-}
-
-
-/* Arrow Icon Hover Effects */
-.arrow-link:hover {
-    color: #00D4FF; /* Change color on hover */
-    transform: scale(1.1); /* Slightly enlarge the icon */
-}
-
-/* Arrow Icon Styling */
-.bx.bxs-right-arrow {
-    font-size: inherit; /* Inherit font size from the parent link */
-    margin-left: 10px; /* Space to the left of the arrow */
-}
-
-
-/* Other styles remain the same */
-
-
-/* Label styling for Featured Projects and Sub-Label */
-.projects-labels {
-    text-align: center;
-    margin-bottom: 30px;
-}
-
-.featured-label {
-    font-size: 2.5rem;
-    font-weight: bold;
-    color: black;
-    margin-bottom: 10px;
-}
-
-
-
-/* Project Section Styles */
-.projects-section {
-    display: flex;
-    flex-direction: column;
-    align-items: center; /* Center all content horizontally */
-    gap: 20px;
-    padding: 20px;
-}
-
-/* Project Container */
-.project-container {
-    display: flex;
-    align-items: center; /* Center items vertically */
-    justify-content: center; /* Center items horizontally */
-    gap: 10px; /* Space between the project card and arrow */
-    
-}
-.cube {
-  height: 80px;
-  width: 80px;
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 6px;
-}
-
-.cube_item {
-  height: 40px;
-  width: 40px;
-  border-radius: 10px;
-  transition: all 0.2s ease-in;
-}
-
-.cube_x {
-  background-color: blueviolet;
-  animation: animateLoaders 1s infinite;
-}
-
-.cube_y {
-  background-color: aqua;
-  animation: animateLoaders 1s 0.5s infinite;
-}
-
-@keyframes animateLoaders {
-  0% {
-    transform: scale(0.8);
-  }
-
-  50% {
-    transform: scale(1.2);
-  }
-
-  100% {
-    transform: scale(0.8);
-  }
-}
-
-.projects-section {
-    position: relative; /* Position relative to allow absolute positioning of the loader */
-}
-
-.loading {
-    position: absolute; /* Absolutely position the loading animation */
-    top: 0; 
-    left: 0; 
-    right: 0; 
-    bottom: 0; 
-    background-color: rgba(255, 255, 255, 0.8); /* Semi-transparent background */
-    display: flex;
-    justify-content: center;
     align-items: center;
-    z-index: 10; /* Ensure it's on top of other content */
+    gap: 20px;
+    padding: 20px;
 }
 
-.cube {
-    height: 80px;
-    width: 80px;
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 6px;
+.project-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
 }
 
-.cube_item {
-    height: 40px;
-    width: 40px;
-    border-radius: 10px;
-    transition: all 0.2s ease-in;
-}
-
-.cube_x {
-    background-color: #29B60B;
-    animation: animateLoaders 1s infinite;
-}
-
-.cube_y {
-    background-color: aqua;
-    animation: animateLoaders 1s 0.5s infinite;
-}
-
-@keyframes animateLoaders {
-    0% {
-        transform: scale(0.8);
-    }
-    50% {
-        transform: scale(1.2);
-    }
-    100% {
-        transform: scale(0.8);
-    }
-}
-
-
-/* Right Arrow Link */
-.arrow-link {
-    display: flex; /* Use flex to center the icon */
-    align-items: center; /* Center vertically */
-    text-decoration: none; /* Remove underline */
-    color: #29B60B; /* Color of the arrow icon */
-    transition: transform 0.3s ease, color 0.3s ease; /* Smooth transition for effects */
-    font-size: 38px; /* Increase size of the icon */
-}
-
-/* Arrow Icon Hover Effects */
-.arrow-link:hover {
-    color: #00D4FF; /* Change color on hover */
-    transform: scale(1.1); /* Slightly enlarge the icon */
-}
-
-/* Arrow Icon Styling */
-.bx.bxs-right-arrow {
-    font-size: inherit; /* Inherit font size from the parent link */
-    margin-left: 10px; /* Space to the left of the arrow */
-}
-
-/* Project Card Styling */
 .project-card {
     display: flex;
-    flex-direction: row; /* Keep image and text side by side */
-    justify-content: flex-start; /* Align items to the start */
-    align-items: center; /* Center the items vertically */
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: center;
     background-color: #fff;
     border-radius: 10px;
     box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
     width: 100%;
-    max-width: 1000px; /* Maximum width */
-    min-height: 400px; /* Set a minimum height for a longer appearance */
-    padding: 20px; /* Added padding for space */
-    margin-bottom: 30px; /* Space between cards */
+    max-width: 1000px;
+    min-height: 400px;
+    padding: 20px;
+    margin-bottom: 30px;
 }
 
-/* Project Image Styling */
 .project-image {
-    flex: 2; /* Allow more space for the image */
+    flex: 2;
     display: flex;
-    justify-content: center; /* Center the image */
+    justify-content: center;
     align-items: center;
-    padding: 10px; /* Padding around the image */
-    margin-left: -70px; /* Increased negative margin to pull the image out of the container */
-    transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out; /* Smooth transition */
+    padding: 10px;
+    margin-left: -70px;
+    transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
     cursor: pointer;
 }
 
 .project-image img {
-    width: 100%; /* Full width of the container */
-    max-width: 1000px; /* Increased maximum width for the image */
-    height: auto; /* Maintain aspect ratio */
-    border-radius: 8px; /* Rounded corners for the image */
-    border: 2px solid #d3d3d3; /* Light grey border */
-    transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out; /* Smooth transition for image scaling */
+    width: 100%;
+    max-width: 1000px;
+    height: auto;
+    border-radius: 8px;
+    border: 2px solid #d3d3d3;
+    transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
 }
 
 .project-image:hover img {
-    transform: scale(1.1); /* Slightly enlarge the image on hover */
-    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2); /* Add shadow effect */
+    transform: scale(1.1);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
 }
 
-
-
-
-/* Project Description */
 .project-description {
     flex: 1;
     padding: 30px;
-    text-align: left; /* Change back to left alignment */
+    text-align: left;
 }
 
-/* Project Description Styles */
 .project-description p {
-    font-size: 0.85rem; /* Smaller font size */
-    color: grey; /* Grey color for the text */
-    margin-bottom: 10px; /* Space between paragraphs */
+    font-size: 0.85rem;
+    color: grey;
+    margin-bottom: 10px;
 }
 
-/* Optional: Adjusting the heading for consistency */
 .project-description h2 {
-    font-size: 1.5rem; /* Adjust as needed for heading */
+    font-size: 1.5rem;
 }
 
-/* Tools Container Styles */
 .tools-container {
     display: flex;
-    justify-content: flex-start; /* Aligns items to the start */
-    gap: 8px; /* Space between the tools */
-    margin-top: 10px; /* Space above the tools */
-    margin-bottom: 15px; /* Space below the tools container */
+    justify-content: flex-start;
+    gap: 8px;
+    margin-top: 10px;
+    margin-bottom: 15px;
     font-weight: bold;
 }
 
-/* Individual Tool Styles */
 .tool {
-    background-color: #ebebeb; /* Light gray background */
-    border-radius: 15px; /* Rounded corners for oblong shape */
-    width: 60px; /* Smaller width for oblong shape */
-    height: 20px; /* Smaller height for the badge */
-    display: flex; /* Flexbox for centering text */
-    justify-content: center; /* Center the text horizontally */
-    align-items: center; /* Center the text vertically */
-    transition: transform 0.3s; /* Animation for hover effect */
+    background-color: #ebebeb;
+    border-radius: 15px;
+    width: 60px;
+    height: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: transform 0.3s;
 }
 
-/* Tool Name Styles */
 .tool-name {
-    color: grey; /* Text color */
-    font-size: 0.7rem; /* Adjusted font size for smaller badge */
-    text-align: center; /* Center text */
+    color: grey;
+    font-size: 0.7rem;
+    text-align: center;
 }
 
-/* Hover Effect for Tools */
 .tool:hover {
-    transform: scale(1.05); /* Slightly increase size on hover */
+    transform: scale(1.05);
 }
 
-/* Button Styling */
 .look-btn {
     position: relative;
     display: inline-flex;
     justify-content: center;
     align-items: center;
     padding: 10px 20px;
-    border: 2px solid grey; /* Border color */
-    border-radius: 8px; /* Rounded corners */
-    font-size: 19px; /* Font size */
-    color: white; /* Text color */
-    background: #4CAF50; /* Background color */
-    text-decoration: none; /* No underline */
-    font-weight: 600; /* Bold text */
-    letter-spacing: 1px; /* Spacing between letters */
-    z-index: 1; /* Stack order */
-    overflow: hidden; /* Hide overflow */
-    transition: .5s; /* Smooth transition */
-    margin-right: 20px; /* Space between button and icons */
+    border: 2px solid grey;
+    border-radius: 8px;
+    font-size: 19px;
+    color: white;
+    background: #4CAF50;
+    text-decoration: none;
+    font-weight: 600;
+    letter-spacing: 1px;
+    z-index: 1;
+    overflow: hidden;
+    transition: .5s;
+    margin-right: 20px;
     cursor: pointer;
 }
 
-/* Button Hover Effects */
 .look-btn::before {
     content: '';
     position: absolute;
     top: 0;
     left: 0;
-    width: 0; /* Initial width */
-    height: 100%; /* Full height */
-    background: #00D4FF; /* Background gradient on hover */
-    z-index: -1; /* Behind text */
-    transition: .5s; /* Smooth transition */
+    width: 0;
+    height: 100%;
+    background: #00D4FF;
+    z-index: -1;
+    transition: .5s;
     cursor: pointer;
 }
 
 .look-btn:hover::before {
-    width: 100%; /* Fill background on hover */
+    width: 100%;
 }
 
 .look-btn:hover {
-    transform: translateY(-10px); /* Move up on hover */
+    transform: translateY(-10px);
 }
 
-/* Responsive Design Adjustments */
+
 @media (max-width: 768px) {
     .project-card {
-        flex-direction: column; /* Stack image and text vertically on smaller screens */
+        flex-direction: column;
     }
 
     .project-image img {
-        max-width: 100%; /* Ensure image scales to fit */
+        max-width: 100%;
     }
 
     .featured-label {
-        font-size: 2rem; /* Adjust featured label size */
+        font-size: 2rem;
     }
 
     .sub-label {
-        font-size: 1.5rem; /* Adjust sub-label size */
+        font-size: 1.5rem;
     }
 
     .tools-container {
-        flex-wrap: wrap; /* Allow tools to wrap on smaller screens */
-        justify-content: center; /* Center tools */
+        flex-wrap: wrap;
+        justify-content: center;
     }
 
     .tool {
-        width: auto; /* Allow width to adjust automatically */
-        padding: 5px; /* Adjust padding */
+        width: auto;
+        padding: 5px;
     }
 
     .look-btn {
-        font-size: 1rem; /* Adjust button font size */
-        padding: 8px 16px; /* Adjust button padding */
-    }
-
-    .arrow-link {
-        font-size: 24px; /* Adjust arrow size */
+        font-size: 1rem;
+        padding: 8px 16px;
     }
 }
 
 @media (max-width: 480px) {
     .featured-label {
-        font-size: 1.5rem; /* Further adjust featured label size */
+        font-size: 1.5rem;
     }
 
     .sub-label {
-        font-size: 1.2rem; /* Further adjust sub-label size */
+        font-size: 1.2rem;
     }
 
     .project-description h2 {
-        font-size: 1.2rem; /* Adjust heading size */
+        font-size: 1.2rem;
     }
 
     .project-description p {
-        font-size: 0.75rem; /* Smaller font size for mobile */
+        font-size: 0.75rem;
     }
 
     .project-image img {
-        max-width: 100%; /* Ensure image scales to fit */
+        max-width: 100%;
     }
 
     .project-card {
-        padding: 10px; /* Adjust padding */
+        padding: 10px;
     }
 }
 
-/* GitHub Icon Styles */
 .github-link {
     position: relative;
     display: inline-flex;
     justify-content: center;
     align-items: center;
-    width: 40px; /* Size of the icon */
+    width: 40px;
     height: 40px;
-    background: grey; /* Background color */
-    border: 2px solid #ededed; /* Border color */
-    border-radius: 50%; /* Circular shape */
-    color: #ededed; /* Icon color */
+    background: grey;
+    border: 2px solid #ededed;
+    border-radius: 50%;
+    color: #ededed;
     text-decoration: none;
-    overflow: hidden; /* To hide the background transition */
-    transition: color 0.5s; /* Smooth color transition */
+    overflow: hidden;
+    transition: color 0.5s;
 }
 
-/* Hover Effects */
 .github-link:hover {
-    color: #39FF14; /* Change icon color on hover */
-    transform: translateY(-10px); /* Slight upward movement */
+    color: #39FF14;
+    transform: translateY(-10px);
 }
 
 .github-link::before {
@@ -1155,25 +758,18 @@ h3.sub-title {
     left: 0;
     width: 0;
     height: 100%;
-    background: white; /* Background color for hover effect */
+    background: white;
     z-index: -1;
-    transition: width 0.3s; /* Smooth transition */
+    transition: width 0.3s;
 }
 
 .github-link:hover::before {
-    width: 100%; /* Fill background on hover */
+    width: 100%;
 }
 
-/* Icon Font Size */
 .github-link i {
-    font-size: 20px; /* Adjust icon size */
+    font-size: 20px;
 }
-
-
-
-
-/* CERTIFICATES */
-
 
 
 .cert-list {
@@ -1195,16 +791,16 @@ h3.sub-title {
     max-width: 1200px;
     margin: 0 auto;
     padding: 2rem;
-    background-color: #f8f9fa; /* Light background for the container */
-    border: 1px solid #ebebeb; /* Light gray border */
-    border-radius: 8px; /* Rounded corners */
-    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1); /* Subtle shadow */
+    background-color: #f8f9fa;
+    border: 1px solid #ebebeb;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1); 
 }
 
 .certificate-list {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); /* Adjust grid to fit smaller screens */
-    gap: 20px; /* Space between certificates */
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px; 
 }
 
 .certificate-item {
@@ -1212,7 +808,7 @@ h3.sub-title {
     padding: 20px;
     border-radius: 10px;
     text-align: center;
-    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Subtle shadow for the certificate item */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
     transition: transform 0.3s ease;
 }
 
@@ -1225,27 +821,27 @@ h3.sub-title {
 .certificate-item:hover {
     background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 212, 255, 1), #29B60B);
     transform: translateY(-10px);
-    color: #fff; /* Change all text color to white */
+    color: #fff;
 }
 .certificate-item:hover .certificate-title,
 .certificate-item:hover .layer h3 {
-    color: #fff; /* Change title text to white on hover */
-    font-weight: bold; /* Make the title bold */
+    color: #fff;
+    font-weight: bold;
 }
 .certificate-title {
     margin-top: 10px;
     font-size: 1.2rem;
     font-weight: bold;
-    color: #00D4FF; /* Match color with the design */
+    color: #00D4FF;
 }
 
 @media (max-width: 768px) {
     #certificates {
-        padding: 100px 20px; /* Reduce padding for smaller screens */
+        padding: 100px 20px;
     }
 
     .certificate-list {
-        grid-template-columns: 1fr; /* Make items stack vertically on small screens */
+        grid-template-columns: 1fr;
     }
 
     .certificate-item {
@@ -1255,11 +851,11 @@ h3.sub-title {
 
 @media (max-width: 480px) {
     #certificates {
-        padding: 50px 10px; /* Further reduce padding on very small screens */
+        padding: 50px 10px;
     }
 
     .certificate-title {
-        font-size: 1rem; /* Adjust title size for small screens */
+        font-size: 1rem;
     }
 }
 .cert img {
@@ -1289,16 +885,16 @@ h3.sub-title {
     text-align: center;
     font-size: 20px;
     font-weight: bold;
-    transition: height 0.5s, color 0.5s; /* Include color transition for smooth effect */
+    transition: height 0.5s, color 0.5s;
 }
 .layer:hover {
-    height: 100%; /* Show the layer on hover */
-    background: linear-gradient(rgba(0, 0, 0, 0.6),#29B60B, rgba(0, 212, 255, 1)); /* Add the gradient on hover */
-    color: #fff; /* Change layer text color to white on hover */
+    height: 100%;
+    background: linear-gradient(rgba(0, 0, 0, 0.6),#29B60B, rgba(0, 212, 255, 1));
+    color: #fff;
 }
 .layer a:hover {
-    color: #fff; /* Change button color to white on hover */
-    background: rgba(0, 212, 255, 1); /* Add background color on hover */
+    color: #fff;
+    background: rgba(0, 212, 255, 1); 
 }
 
 .cert:hover img {
@@ -1345,21 +941,20 @@ h3.sub-title {
 .btn:hover {
     background: #29B60B;
 }
-/* CONTACT */
-/* CONTACT */
+
 .row {
-    display: flex; /* Use flexbox for horizontal layout */
-    align-items: flex-start; /* Align items at the top */
+    display: flex; 
+    align-items: flex-start; 
 }
 
 .contact-left {
-    flex-basis: 35%; /* Set width */
-    padding: 50px; /* Adjusted padding */
+    flex-basis: 35%;
+    padding: 50px; 
 }
 
 .contact-right {
-    flex-basis: 60%; /* Set width */
-    padding: 50px; /* Adjusted padding */
+    flex-basis: 60%; 
+    padding: 50px; 
 }
 
 .contact-left p {
@@ -1412,18 +1007,18 @@ form input, form textarea {
 form .btn2 {
     padding: 14px 60px;
     font-size: 18px;
-    margin: 20px 0; /* Adjusted margin */
+    margin: 20px 0; 
     background: var(--primary-color);
     color: white;
     font-weight: bold;
     cursor: pointer;
-    border: none; /* Remove default border */
-    border-radius: 5px; /* Consistent with other buttons */
-    transition: background 0.3s; /* Smooth transition */
+    border: none; 
+    border-radius: 5px; 
+    transition: background 0.3s;
 }
 
 form .btn2:hover {
-    background: darken(var(--primary-color), 10%); /* Darkens color on hover */
+    background: darken(var(--primary-color), 10%);
 }
 
 #span {
@@ -1432,42 +1027,41 @@ form .btn2:hover {
     display: block;
 }
 
-/* Responsive Styles */
 @media (max-width: 768px) {
     .row {
-        flex-direction: column; /* Stack columns vertically */
-        align-items: center; /* Center align items */
+        flex-direction: column;
+        align-items: center;
     }
 
     .contact-left, .contact-right {
-        flex-basis: 100%; /* Take full width */
-        padding: 20px; /* Adjust padding for smaller screens */
+        flex-basis: 100%;
+        padding: 20px;
     }
 
     .contact-left p {
-        margin-top: 15px; /* Reduce margin for smaller screens */
+        margin-top: 15px;
     }
     
     .sub-title-contact {
-        font-size: 1.5em; /* Adjust font size for smaller screens */
+        font-size: 1.5em;
     }
     
     form .btn2 {
-        padding: 14px 40px; /* Adjust button size */
+        padding: 14px 40px;
     }
 }
 
 @media (max-width: 480px) {
     .sub-title-contact {
-        font-size: 1.2em; /* Further adjust font size for extra small screens */
+        font-size: 1.2em;
     }
 
     form input, form textarea {
-        font-size: 16px; /* Reduce font size for inputs */
+        font-size: 16px;
     }
 
     form .btn2 {
-        padding: 12px 30px; /* Adjust button size */
+        padding: 12px 30px;
     }
 }
 
@@ -1530,93 +1124,93 @@ form .btn2:hover {
 	}
 }
 .uf-contact-form-01 { 
-    max-width: 1000px; /* Increased max width for larger horizontal layout */
-    margin: auto; /* Center the form */
+    max-width: 1000px;
+    margin: auto;
 }
 
 .contact-form {
-    display: flex; /* Use flexbox for horizontal layout */
-    flex-direction: row; /* Arrange children in a row */
-    align-items: flex-start; /* Align items at the start */
-    padding: 30px; /* Increased padding inside the box */
-    border: 1px solid #fff; /* Border around the box */
-    border-radius: 10px; /* Rounded corners */
-    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1); /* Subtle shadow for depth */
-    background-color: #fff; /* Light background color */
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    padding: 30px;
+    border: 1px solid #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    background-color: #fff;
 }
 
 .contact-info {
-    flex: 1; /* Take up equal space */
-    text-align: center; /* Center text */
-    margin-right: 30px; /* Space between contact info and form */
+    flex: 1;
+    text-align: center;
+    margin-right: 30px;
 }
 
 .uf-ct-01-text-primary {
-    color: #29B60B; /* Primary text color */
-    font-size: 32px; /* Set font size to 32 pixels */
-    font-weight: bold; /* Ensure the text is bold */
-    margin-bottom: 10px; /* Space below heading */
+    color: #29B60B;
+    font-size: 32px;
+    font-weight: bold;
+    margin-bottom: 10px;
 }
 
 .contact-description {
-    margin-bottom: 30px; /* Increased space below the paragraph */
-    font-size: 16px; /* Increased font size */
+    margin-bottom: 30px;
+    font-size: 16px;
 }
 
 .uf-img-contact-form-01 {
-    max-width: 100%; /* Responsive image */
-    animation: uf-animation 4s ease-in-out 1s infinite alternate; /* Animation */
-    position: relative; /* Positioning for animation */
-    margin-top: 30px; /* Increased space above the image */
+    max-width: 100%;
+    animation: uf-animation 4s ease-in-out 1s infinite alternate;
+    position: relative;
+    margin-top: 30px;
 }
 
 .form-container {
-    flex: 1; /* Take up equal space */
-    padding-left: 30px; /* Increased space between contact info and form */
+    flex: 1;
+    padding-left: 30px;
 }
 
 .form-group {
-    margin-bottom: 2rem; /* Increased space between form fields */
+    margin-bottom: 2rem;
 }
 
 .form-label {
-    font-weight: bold; /* Bold labels */
-    font-size: 1rem; /* Increased font size */
+    font-weight: bold;
+    font-size: 1rem;
 }
 
 .form-control {
-    width: 100%; /* Full width inputs */
-    padding: 1rem; /* Increased padding for larger input fields */
-    font-size: 1rem; /* Adjusted font size for input */
-    border: 1px solid #ced4da; /* Default border color */
-    border-radius: 0.25rem; /* Rounded corners */
-    background-color: #fff; /* White background */
+    width: 100%;
+    padding: 1rem;
+    font-size: 1rem;
+    border: 1px solid #ced4da;
+    border-radius: 0.25rem;
+    background-color: #fff;
 }
 
 .form-control:focus {
-    border-color: #29B60B; /* Green border on focus */
-    box-shadow: 0 0 0 .25rem rgba(41, 182, 11, 0.25); /* Green shadow */
+    border-color: #29B60B;
+    box-shadow: 0 0 0 .25rem rgba(41, 182, 11, 0.25);
 }
 
 .form-text {
-    color: #29B60B; /* Green text for help messages */
-    font-size: 1rem; /* Increased font size */
+    color: #29B60B;
+    font-size: 1rem;
 }
 
 .uf-ct-01-btn-primary {
-    background-color: #29B60B; /* Default green color */
-    color: #fff; /* White text color */
-    border: none; /* Remove border */
-    padding: 1rem 1.5rem; /* Increased button padding */
-    font-size: 1.125rem; /* Increased button font size */
-    border-radius: 0.25rem; /* Button border radius */
-    cursor: pointer; /* Pointer cursor on hover */
-    transition: background-color 0.3s ease, transform 0.3s ease; /* Transition effects */
+    background-color: #29B60B;
+    color: #fff;
+    border: none;
+    padding: 1rem 1.5rem;
+    font-size: 1.125rem;
+    border-radius: 0.25rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.3s ease;
 }
 
 .uf-ct-01-btn-primary:hover {
-    background-color: #00D4FF; /* Hover blue color */
-    transform: translateY(-5px); /* Move button up on hover */
+    background-color: #00D4FF;
+    transform: translateY(-5px);
 }
 
 @keyframes uf-animation {
@@ -1626,322 +1220,56 @@ form .btn2:hover {
 }
 
 .text-decoration-none {
-    color: #29B60B; /* Green color for links */
+    color: #29B60B;
 }
 
-/* Hide the image on small devices */
 @media (max-width: 768px) {
     .uf-img-contact-form-01 {
-        display: none; /* Hide the image */
+        display: none;
     }
 }
 
-/* Responsive Design for Small Screens */
 @media (max-width: 768px) {
     .contact-form {
-        flex-direction: column; /* Stack elements vertically */
-        align-items: center; /* Center elements */
+        flex-direction: column;
+        align-items: center;
     }
 
     .contact-info {
-        margin-right: 0; /* Remove margin on smaller screens */
-        margin-bottom: 20px; /* Space below contact info */
-        text-align: center; /* Center text for better alignment */
+        margin-right: 0;
+        margin-bottom: 20px;
+        text-align: center;
     }
 
     .form-container {
-        padding-left: 0; /* Remove left padding on smaller screens */
-        width: 100%; /* Ensure full width for the form */
+        padding-left: 0;
+        width: 100%;
     }
 
     .uf-ct-01-text-primary {
-        font-size: 28px; /* Adjust heading font size for small screens */
+        font-size: 28px;
     }
 
     .contact-description {
-        font-size: 14px; /* Adjust description font size for small screens */
+        font-size: 14px;
     }
 
     .form-label,
     .form-text {
-        font-size: 0.9rem; /* Adjust font sizes for better readability */
+        font-size: 0.9rem;
     }
 
     .form-control {
-        font-size: 1rem; /* Set a readable font size for inputs */
+        font-size: 1rem;
     }
 
     .uf-ct-01-btn-primary {
-        font-size: 1rem; /* Adjust button font size */
+        font-size: 1rem;
     }
 }
 
-.loader {
-  --col1: rgba(228, 19, 141, 0.925);
-  --col2: rgb(255, 179, 80);
-  font-size: 2em;
-  font-weight: 600;
-  perspective: 800px;
-  position: relative;
-}
-
-.loader::after,
-.loader::before,
-.loader .text::after,
-.loader .text::before {
-  perspective: 800px;
-  animation: anim 2s ease-in-out infinite, dotMove 10s ease-out alternate infinite, move 10s linear infinite 1s;
-  content: '●';
-  color: var(--col1);
-  position: absolute;
-  translate: -60px 500px;
-  width: 5px;
-  height: 5px;
-}
-
-.loader::before {
-  animation-delay: 3s;
-  color: var(--col1);
-}
-
-.loader .text::before {
-  color: var(--col2);
-  animation-delay: 2s;
-}
-
-.loader .text::after {
-  color: var(--col2);
-}
-
-.loader .text {
-  animation: anim 20s linear infinite, move 10s linear infinite 1s;
-  color: transparent;
-  background-image: linear-gradient(90deg, 
-  var(--col1) 0%,
-  var(--col2) 100%);
-  background-clip: text;
-  background-size: 100%;
-  background-repeat: no-repeat;
-  transform: skew(5deg, -5deg);
-  -webkit-background-clip: text;
-  position: relative;
-}
-
-@keyframes anim {
-  0%, 100% {
-    text-shadow: 2px 0px 2px rgba(179, 158, 158, .5);
-  }
-
-  50% {
-    background-size: 0%;
-    background-position-x: left;
-    text-shadow: 2px 10px 6px rgba(179, 158, 158, 1);
-  }
-}
-
-@keyframes move {
-  50% {
-    translate: 0px 0px;
-    rotate: x 60deg;
-    transform: skew(-5deg, 5deg);
-  }
-}
-
-@keyframes dotMove {
-  0%, 100% {
-    translate: -60px 300px;
-  }
-
-  50% {
-    translate: 160px -250px;
-    scale: .5;
-    opacity: .85;
-  }
-}
-
-
-/* From Uiverse.io by roroland */ 
-.loader {
-    --col1: rgba(228, 19, 141, 0.925);
-    --col2: rgb(255, 179, 80);
-    font-size: 2em;
-    font-weight: 600;
-    perspective: 800px;
-    position: relative;
-  }
-  
-  .loader::after,
-  .loader::before,
-  .loader .text::after,
-  .loader .text::before {
-    perspective: 800px;
-    animation: anim 2s ease-in-out infinite, dotMove 10s ease-out alternate infinite, move 10s linear infinite 1s;
-    ;
-    content: '●';
-    color: var(--col1);
-    position: absolute;
-    translate: -60px 500px;
-    width: 5px;
-    height: 5px;
-  }
-  
-  .loader::before {
-    animation-delay: 3s;
-    color: var(--col1);
-  }
-  
-  .loader .text::before {
-    color: var(--col2);
-    animation-delay: 2s;
-  }
-  
-  .loader .text::after {
-    color: var(--col2);
-  }
-  
-  .loader .text {
-    animation: anim 20s linear infinite, move 10s linear infinite 1s;
-    color: transparent;
-    background-image: linear-gradient(90deg, 
-    var(--col1) 0%,
-    var(--col2) 100%);
-    background-clip: text;
-    background-size: 100%;
-    background-repeat: no-repeat;
-    transform: skew(5deg, -5deg);
-    -webkit-background-clip: text;
-    position: relative;
-  }
-  
-  @keyframes anim {
-    0%, 100% {
-      text-shadow: 2px 0px 2px rgba(179, 158, 158, .5);
-    }
-  
-    50% {
-      background-size: 0%;
-      background-position-x: left;
-      text-shadow: 2px 10px 6px rgba(179, 158, 158, 1);
-    }
-  }
-  
-  @keyframes move {
-    50% {
-      translate: 0px 0px;
-      rotate: x 60deg;
-      transform: skew(-5deg, 5deg);
-    }
-  }
-  
-  @keyframes dotMove {
-    0%, 100% {
-      translate: -60px 300px;
-    }
-  
-    50% {
-      translate: 160px -250px;
-      scale: .5;
-      opacity: .85;
-    }
-  }
-
-
-
-  .loader {
-    --col1: #0c6;  /* Updated from rgba(228, 19, 141, 0.925) to #0c6 */
-    --col2: aqua;
-    font-size: 2em;
-    font-weight: 600;
-    perspective: 800px;
-    position: fixed; /* Position fixed to cover the entire viewport */
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    display: flex;
-    justify-content: center; /* Center horizontally */
-    align-items: center; /* Center vertically */
-    background: rgba(255, 255, 255, 0.8); /* Background color with some transparency */
-    backdrop-filter: blur(5px); /* Blur effect for the background */
-    z-index: 9999; /* Ensure loader is above other elements */
-  }
-  
-  .loader::after,
-  .loader::before,
-  .loader .text::after,
-  .loader .text::before {
-    perspective: 800px;
-    animation: anim 2s ease-in-out infinite, dotMove 10s ease-out alternate infinite, move 10s linear infinite 1s;
-    content: '●';
-    color: var(--col1);
-    position: absolute;
-    translate: -60px 500px;
-    width: 5px;
-    height: 5px;
-  }
-  
-  .loader::before {
-    animation-delay: 3s;
-    color: var(--col1);
-  }
-  
-  .loader .text::before {
-    color: var(--col2);
-    animation-delay: 2s;
-  }
-  
-  .loader .text::after {
-    color: var(--col2);
-  }
-  
-  .loader .text {
-    animation: anim 20s linear infinite, move 10s linear infinite 1s;
-    color: transparent;
-    background-image: linear-gradient(90deg, 
-    var(--col1) 0%,
-    var(--col2) 100%);
-    background-clip: text;
-    background-size: 100%;
-    background-repeat: no-repeat;
-    transform: skew(5deg, -5deg);
-    -webkit-background-clip: text;
-    position: relative;
-  }
-  
-  @keyframes anim {
-    0%, 100% {
-      text-shadow: 2px 0px 2px rgba(179, 158, 158, .5);
-    }
-  
-    50% {
-      background-size: 0%;
-      background-position-x: left;
-      text-shadow: 2px 10px 6px rgba(179, 158, 158, 1);
-    }
-  }
-  
-  @keyframes move {
-    50% {
-      translate: 0px 0px;
-      rotate: x 60deg;
-      transform: skew(-5deg, 5deg);
-    }
-  }
-  
-  @keyframes dotMove {
-    0%, 100% {
-      translate: -60px 300px;
-    }
-  
-    50% {
-      translate: 160px -250px;
-      scale: .5;
-      opacity: .85;
-    }
-  }
 
  
-/* From Uiverse.io by omriluz */
 .form-container {
     width: 400px;
     background: linear-gradient(#fff, #fff) padding-box,
@@ -1953,7 +1281,7 @@ form .btn2:hover {
     color: white;
     display: flex;
     flex-direction: column;
-    gap: 2px; /* Reduced from 20px to 10px */
+    gap: 2px;
     box-sizing: border-box;
     border-radius: 16px;
     background-size: 200% 100%;
@@ -1963,13 +1291,13 @@ form .btn2:hover {
 .form-container .form {
     display: flex;
     flex-direction: column;
-    gap: 2px; /* Reduced from 20px to 10px */
+    gap: 2px;
 }
 
 .form-container .form-group {
     display: flex;
     flex-direction: column;
-    gap: 2px; /* Adjusted to reduce space between label and input */
+    gap: 2px;
 }
 
 .form-container .form-group label {
@@ -2042,81 +1370,4 @@ form .btn2:hover {
     100% {
         background-position: 0% 50%;
     }
-}
-
-.button {
-    width: 50px;
-    height: 50px;
-    border-radius: 50%;
-    background-color: rgb(20, 20, 20);
-    border: none;
-    font-weight: 600;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    box-shadow: 0px 0px 0px 4px rgba(180, 160, 255, 0.253);
-    cursor: pointer;
-    transition-duration: 0.3s;
-    overflow: hidden;
-    position: fixed;
-    right: 20px;
-    bottom: 20px;
-    opacity: 1;
-    transition: opacity 0.5s ease-in-out;
-  }
-
-  .button.hide {
-    opacity: 0;
-    pointer-events: none;
-  }
-
-  .svgIcon {
-    width: 12px;
-    transition-duration: 0.3s;
-  }
-
-  .svgIcon path {
-    fill: white;
-  }
-
-  .button:hover {
-    width: 140px;
-    border-radius: 50px;
-    transition-duration: 0.3s;
-    background-color: #0c6;
-    align-items: center;
-  }
-
-  .button:hover .svgIcon {
-    transition-duration: 0.3s;
-    transform: translateY(-200%);
-  }
-
-  .button::before {
-    position: absolute;
-    bottom: -20px;
-    content: "Back to Top";
-    color: white;
-    font-size: 0px;
-  }
-
-  .button:hover::before {
-    font-size: 13px;
-    opacity: 1;
-    bottom: unset;
-    transition-duration: 0.3s;
-  }
-
-  .hidden {
-    opacity: 0;
-    visibility: hidden;
-    transition: visibility 0s, opacity 0.3s ease-in-out;
-}
-
-#backToTopBtn {
-    position: fixed;
-    bottom: 20px;
-    right: 20px;
-    z-index: 1000;
-    transition: visibility 0s, opacity 0.3s ease-in-out;
 }

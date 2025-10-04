@@ -7,22 +7,10 @@
     <link rel="icon" href="images/pixel.png" type="image/icon type">
     <link rel="stylesheet" type="text/css" href="css/style.css">
     <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
-    <script src="https://kit.fontawesome.com/706ef270dd.js" crossorigin="anonymous"></script>
-    
-
     
 </head>
 <body>
    
-        <div class="loader">
-          <span class="text">Loading</span>
-        </div>
-        
-        <div class="content" style="display: none;"> 
-         
-        </div>
-   
-      
     <header class="header">
         <a href="#" class="logo">CHANO</a>
         <input type="checkbox" id="check">
@@ -40,10 +28,7 @@
         </nav>
     </header>
     
-    
-    
     <section class="home" id="headerhome">
-        
         <div class="home-content">
             <div class="image-section">
               <img src="images/pixel.png" alt="Profile Image">
@@ -52,7 +37,6 @@
                 <h1>Hello, <span class="chano">I'm Chano</span></h1>
                 <h3><span class="green-text">Offering</span> Innovative <span class="green-text">Cloud Computing</span> Solutions</h3>
               <div class="projects-and-icons">
-                <!-- <button class="projects-btn">Projects</button> -->
                 <a href="#projects" class="projects-btn">Projects</a>
                 <div class="social-icons">
                   <a href="#"><i class='bx bxl-upwork'></i></a>
@@ -64,10 +48,7 @@
             </div>
           </div>
       </section>
-      
-      
-<!-- ABOUT ME -->
- <!-- ABOUT ME -->
+         
 <section id="about">
     <div class="projects-labels">
         <h1 class="featured-label">ABOUT ME</h1>
@@ -76,120 +57,24 @@
     <div class="aboutcontainer">
         <div class="about-col-2">
             <div class="tab-titles">
-                <p class="tab-links active-link" onclick="opentab('about-content', event)"> <i class='bx bx-user'></i> About Me</p>
-                <p class="tab-links" onclick="opentab('skills', event)"><i class='bx bx-devices'></i> Skills</p>
-                <p class="tab-links" onclick="opentab('experience', event)"> <i class='bx bx-edit'></i> Experience</p>
-                <p class="tab-links" onclick="opentab('education', event)"> <i class='bx bx-book'></i> Education</p>
+                <p class="tab-links active-link"> <i class='bx bx-user'></i> About Me</p>
+                <p class="tab-links"><i class='bx bx-devices'></i> Skills</p>
+                <p class="tab-links"> <i class='bx bx-edit'></i> Experience</p>
+                <p class="tab-links"> <i class='bx bx-book'></i> Education</p>
             </div>
             
             <div class="tab-contents active-tab" id="about-content">
                 <p class="about-text">
-                    <strong><span class="highlight-name">I'm Jonh Christian Pereda</span></strong>, currently a 3rd-year BS Information Technology student majoring
+                    <strong><span class="highlight-name">I'm Jonh Christian Pereda</span></strong>, currently a 4th-year BS Information Technology student majoring
                     in web and app development. My journey in IT has fueled my passion for building innovative web and mobile applications,
                     and I have a strong interest in cloud computing. I am eager to apply my skills in a professional setting, with a keen
                     ambition to land a role in cloud technologies. This portfolio showcases my skills, projects, and experiences that
                     reflect my dedication to the field. Explore my work and let's connect!
                 </p>
             </div>
-            <div class="tab-contents" id="skills">
-                <div class="skills-container">
-                    <div class="skill-item">
-                        <img src="icon/python.png" alt="Python" class="skill-image">
-                        <p>Python (Flask, Django)</p>
-                    </div>
-                    <div class="skill-item">
-                        <img src="icon/c++.jpg" alt="C++" class="skill-image">
-                        <p>C++</p>
-                    </div>
-                    <div class="skill-item">
-                        <img src="icon/js.png" alt="JavaScript" class="skill-image">
-                        <p>JavaScript</p>
-                    </div>
-                    <div class="skill-item">
-                        <img src="icon/flutter.svg" alt="Flutter" class="skill-image">
-                        <p>Flutter</p>
-                    </div>
-                    <div class="skill-item">
-                        <img src="icon/oracle.png" alt="Oracle Database" class="skill-image">
-                        <p>Oracle Database</p>
-                    </div>
-                    <div class="skill-item">
-                        <img src="icon/workbench.png" alt="Workbench" class="skill-image">
-                        <p>Workbench</p>
-                    </div>
-                    <div class="skill-item">
-                        <img src="icon/figma.png" alt="Figma" class="skill-image">
-                        <p>Figma</p>
-                    </div>
-                    <div class="skill-item">
-                        <img src="icon/xd.png" alt="Adobe XD" class="skill-image">
-                        <p>Adobe XD</p>
-                    </div>
-                    <div class="skill-item">
-                        <img src="icon/ai.avif" alt="Adobe Illustrator" class="skill-image">
-                        <p>Adobe Illustrator</p>
-                    </div>
-                    <div class="skill-item">
-                        <img src="icon/canva.jfif" alt="Canva" class="skill-image">
-                        <p>Canva</p>
-                    </div>
-                    <div class="skill-item">
-                        <img src="icon/microsoft.png" alt="Microsoft Office Suite" class="skill-image">
-                        <p>MOS</p>
-                    </div>
-                    <div class="skill-item">
-                        <img src="icon/github.webp" alt=Github" class="skill-image">
-                        <p>Github</p>
-                    </div>
-                </div>
-            </div>
-            <div class="tab-contents" id="experience">
-                <section class="col">
-                    <header class="title">
-                        <h2>EXPERIENCE</h2>
-                    </header>
-                    <div class="contents">
-                        <div class="box">
-                            <h4>2024</h4>
-                            <h3>Student Assistant at Manuel S. Enverga University Foundation</h3>
-                            <div class="experience-details">
-                                <ul>
-                                    <li><p>Managed inventory and assisted in the organization of supplies.</p></li>
-                                    <li><p>Developed and implemented social media marketing strategies.</p></li>
-                                    <li><p>Designed promotional materials for events and workshops.</p></li>
-                                </ul>
-                            </div>
-                        </div>
-                    </div>
-                </section>
-            </div>
-            <div class="tab-contents" id="education">
-                <section class="col">
-                    <header class="title">
-                        <h2>EDUCATION</h2>
-                    </header>
-                    <div class="contents">
-                        <div class="box">
-                            <h4>2021 - 2026</h4>
-                            <h3>Bachelor of Science in Information Technology</h3>
-                            <p>Major in Web Application Development at Manuel S. Enverga University Foundation</p>
-                        </div>
-                        <div class="box">
-                            <h4>2019 - 2021</h4>
-                            <h3>Science, Technology, Engineering, and Mathematics (STEM) Program</h3>
-                            <p>Senior High School at Manuel S. Enverga University Foundation</p>
-                        </div>
-                    </div>
-                </section>
-            </div>
         </div>
     </div>
 </section>
-
-
-
-
-
 
 <section id="services">
     <div>
@@ -227,10 +112,6 @@
     </div>
 </section>
 
- 
-
-
-
 <section id="projects">
     <div class="projects-section">
         <div class="projects-labels">
@@ -265,62 +146,9 @@
                     <a href="#" class="github-link"><i class='bx bxl-figma bx-tada'></i></a>
                 </div>
             </div>
-            <div class="arrow-container">
-                <a href="#" class="arrow-link" data-direction="next"> <!-- Next Arrow Link -->
-                    <i class='bx bxs-right-arrow'></i>
-                </a>
-                <a href="#" class="arrow-link" data-direction="previous"> <!-- Back Arrow Link -->
-                    <i class='bx bxs-left-arrow'></i>
-                </a>
-            </div>
         </div>
-
-        <div class="project-container" style="display: none;">
-            <div class="project-card">
-                <div class="project-image">
-                    <img href="https://www.figma.com/proto/zhvewLhi2hjvwP8A683pty/KAISKO?node-id=77
-                    -54&node-type=canvas&t=dRLq1psjTza6EHLq-1&scaling=scale-down&content-scaling=fixed&page-
-                    id=0%3A1&starting-point-node-id=77%3A54&show-proto-sidebar=1" target="_blank"
-                     src="projects/kaiskoproject.png" alt="KAISKO">
-                </div>
-                <div class="project-description">
-                    <h2>KAISKO</h2>
-                    <p><strong>A Scholarship | Offer A Scholarship</strong></p>
-                    <p>UI/UX design to find a scholarship offer like a mobile app and to offer a scholarship, saving time for users in finding scholarships.</p>
-                    <p>John Christian Pereda | Francis Ronda | Franck Nadora | John Carlo Cortez | Tyrone Santiago</p>
-                    <div class="tools-container">
-                        <div class="tool"><span class="tool-name">Canva</span></div>
-                        <div class="tool"><span class="tool-name">Figma</span></div>
-                        <div class="tool"><span class="tool-name">GPT</span></div>
-                    </div>
-                    <a href="https://www.figma.com/proto/zhvewLhi2hjvwP8A683pty/KAISKO?node-
-                    id=77-54&node-type=canvas&t=dRLq1psjTza6EHLq-1&scaling=scale-down&content-scaling=
-                    fixed&page-id=0%3A1&starting-point-node-id=77%3A54&show-proto-sidebar=1"  target="_blank" 
-                    class="project-link">
-                        <button class="look-btn">Take a Look</button>
-                    </a>
-                    <a href="#" class="github-link"><i class='bx bxl-figma bx-tada'></i></a>
-                </div>
-            </div>
-            <div class="arrow-container">
-                <a href="#" class="arrow-link" data-direction="next"> <!-- Next Arrow Link -->
-                    <i class='bx bxs-right-arrow'></i>
-                </a>
-                <a href="#" class="arrow-link" data-direction="previous"> <!-- Back Arrow Link -->
-                    <i class='bx bxs-left-arrow'></i>
-                </a>
-            </div>
-        </div>
-
-        <!-- Additional project containers can be added here -->
     </div>
 </section>
-
-
-
-
-
-<!-- CERTIFICATE -->
 
 <section id="certificates">
     <div >
@@ -431,109 +259,9 @@
                       <button type="submit" class="form-submit-btn">Submit</button>
                     </form>
                   </div>
-
             </div>
         </div>
     </div>
 </section>
-
-
-
-
-
-
-
-
- <footer>
-    
-    <button class="button" id="backToTopBtn" onclick="scrollToTop()">
-        <svg class="svgIcon" viewBox="0 0 384 512">
-          <path
-            d="M214.6 41.4c-12.5-12.5-32.8-12.5-45.3 0l-160 160c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0L160 141.2V448c0 17.7 14.3 32 32 32s32-14.3 32-32V141.2L329.4 246.6c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3l-160-160z"
-          ></path>
-        </svg>
-      </button>
-    </footer>
-
-
-
-<script src="css/script.js"></script>
-
-<script>
-    window.addEventListener('load', function() {
-    const loader = document.querySelector('.loader');
-    const content = document.querySelector('.content');
-    
-    // Delay showing content for a more dramatic effect
-    setTimeout(() => {
-      loader.style.display = 'none'; // Hide the loader
-      content.style.display = 'block'; // Show the content
-      document.body.style.overflow = 'auto'; // Re-enable scrolling
-    }, 4000); // Match this with the loading duration (4 seconds)
-  });
-</script>
-
-<script>
-    document.addEventListener("DOMContentLoaded", function() {
-        const projectContainers = document.querySelectorAll('.project-container');
-        let currentProjectIndex = 0;
-
-        // Function to show the project at the current index
-        function showProject(index) {
-            projectContainers.forEach((project, i) => {
-                project.style.display = i === index ? 'flex' : 'none'; // Show current project, hide others
-            });
-        }
-
-        // Function to show loading animation
-        function showLoading() {
-            const loadingDiv = document.createElement('div');
-            loadingDiv.classList.add('loading');
-
-            loadingDiv.innerHTML = `
-                <div class="cube">
-                    <div class="cube_item cube_x"></div>
-                    <div class="cube_item cube_y"></div>
-                    <div class="cube_item cube_x"></div>
-                    <div class="cube_item cube_y"></div>
-                </div>
-            `;
-
-            document.querySelector('.projects-section').appendChild(loadingDiv);
-
-            // Remove loading animation after a delay
-            setTimeout(() => {
-                loadingDiv.remove();
-            }, 1000);
-        }
-
-        // Initial display setup
-        showProject(currentProjectIndex);
-
-        // Add event listeners to arrow links
-        document.querySelectorAll('.arrow-link').forEach(link => {
-            link.addEventListener('click', function(e) {
-                e.preventDefault(); // Prevent the default anchor click behavior
-                const direction = this.getAttribute('data-direction');
-
-                // Show loading animation
-                showLoading();
-
-                // Change currentProjectIndex based on the direction
-                setTimeout(() => {
-                    if (direction === 'next') {
-                        currentProjectIndex = (currentProjectIndex + 1) % projectContainers.length; // Loop to the first project
-                    } else if (direction === 'previous') {
-                        currentProjectIndex = (currentProjectIndex - 1 + projectContainers.length) % projectContainers.length; // Loop to the last project
-                    }
-
-                    // Show the selected project
-                    showProject(currentProjectIndex);
-                }, 1000); // Change project after loading animation
-            });
-        });
-    });
-</script>
-
 </body>
 </html>
